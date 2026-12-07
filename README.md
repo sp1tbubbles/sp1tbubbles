@@ -6,11 +6,11 @@
 
 ───── ⋆⋅☆⋅⋆ ─────
 
-wilbur / wil
+Salem~
 
-he/him
+she/they
 
-puppyboy and femboy<3
+puppygirl<3
 
 pretty much comitted my entire personality to being a dumb dog on the internet lmao 
 
