@@ -6,7 +6,7 @@
 
 ───── ⋆⋅☆⋅⋆ ─────
 
-Salem~
+!!I DONT ERP!!
 
 she/they
 
@@ -18,7 +18,9 @@ into writing, music, skatbording, n other shit ࣪𖤐.ᐟ
 
 yumeshipper(no, im not fucking weird about it.)
 
+I’m open to any questions!(nsfw or not!)
+
 usually listening to some loud shit music or staring at my screen doing nothing productive
 
-kinda quiet tbh dont expect me to speak much
+lowkey kinky asf :3
 
